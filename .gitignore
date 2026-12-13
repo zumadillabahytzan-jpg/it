@@ -1,0 +1,19 @@
+# Operating system & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Internal university source documents (not needed for public static site)
+*.docx
+*.xlsx
+
+# Local pre-integration backup directory
+backups/
+
+# Temporary logs or scratch files
+*.log
+.tmp/
